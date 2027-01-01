@@ -1,0 +1,30 @@
+\begin{table}[h]
+\centering
+\caption{Field-dependent part of the error at the end of the flow. Left:
+$|e(x)-e(0)|$ at $x=1$ relative to the numerical reference, against the certificate
+\eqref{eq:fdbound}, with $\beta$ and $L$ chosen to minimise it. Right: $\|e'\|_\zeta$ in the
+normalised weight \eqref{eq:weight} with $\zeta=3$ for every entry, against the certificate
+of Proposition~\ref{prop:energy}, with $L$ chosen to minimise it. Both certificates and the
+reference norms are for the continuation of Proposition~\ref{prop:cont}; the reference norms
+are integrated over $|\varphi|\le7$ in $d=0$ and $|x|\le6$ in $d=3$. The last column is the
+contribution of the initial norm $\|e'(0)\|_\zeta$ to the certificate.}
+\label{tab:deriv}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{ccccccccc}
+\hline\hline
+ & & \multicolumn{3}{c}{$|e(1)-e(0)|$} & \multicolumn{4}{c}{$\|e'\|_\zeta$, $\zeta=3$} \\
+$d$ & $N$ & reference & certificate & ratio & reference & certificate & ratio & initial \\
+\hline
+0 & 2 & $1.2\times10^{-2}$ & $5.0\times10^{-2}$ & 4.30 & $7.5\times10^{-3}$ & $3.6\times10^{-2}$ & 4.73 & $1.4\times10^{-6}$ \\
+0 & 3 & $1.4\times10^{-3}$ & $1.5\times10^{-2}$ & 10.3 & $1.0\times10^{-3}$ & $9.8\times10^{-3}$ & 9.38 & $3.3\times10^{-9}$ \\
+0 & 4 & $1.2\times10^{-4}$ & $7.1\times10^{-3}$ & 58.4 & $6.5\times10^{-4}$ & $5.2\times10^{-3}$ & 7.87 & $2.6\times10^{-5}$ \\
+0 & 5 & $1.0\times10^{-4}$ & $8.5\times10^{-3}$ & 82.7 & $3.0\times10^{-4}$ & $5.4\times10^{-3}$ & 17.8 & $9.8\times10^{-4}$ \\
+0 & 6 & $6.9\times10^{-6}$ & $1.4\times10^{-2}$ & 1987 & $6.1\times10^{-4}$ & $7.0\times10^{-3}$ & 11.3 & $2.4\times10^{-3}$ \\
+0 & 7 & $1.0\times10^{-5}$ & $6.3\times10^{-3}$ & 604 & $7.2\times10^{-5}$ & $7.1\times10^{-3}$ & 97.5 & $1.6\times10^{-3}$ \\
+3 & 2 & $6.4\times10^{-3}$ & $1.0\times10^{-1}$ & 15.5 & $4.0\times10^{-3}$ & $4.6\times10^{-2}$ & 11.4 & $3.2\times10^{-8}$ \\
+3 & 3 & $9.6\times10^{-4}$ & $3.5\times10^{-2}$ & 35.6 & $6.5\times10^{-4}$ & $2.1\times10^{-2}$ & 31.1 & $3.2\times10^{-8}$ \\
+3 & 4 & $1.2\times10^{-4}$ & $1.3\times10^{-2}$ & 103 & $7.9\times10^{-5}$ & $1.2\times10^{-2}$ & 150 & $5.2\times10^{-5}$ \\
+3 & 5 & $7.2\times10^{-6}$ & $7.6\times10^{-3}$ & 1051 & $3.4\times10^{-5}$ & $1.5\times10^{-2}$ & 418 & $9.6\times10^{-4}$ \\
+\hline\hline
+\end{tabular}
+\end{table}
